@@ -1,1 +1,3 @@
 pytest-homeassistant-custom-component==0.13.375
+# habluetooth 10 removed a function that the test plugin above patches.
+habluetooth<10
